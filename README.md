@@ -20,23 +20,24 @@ The repository produces an HTML website, meaning that users do not require codin
 
 ## Adding and Maintaining Datasets
 
-## File Structure
-```
-docs/
-    ├── css
-    ├── cure_search
-    │   └── node_modules
-    ├── metadata
-    └── Project_Database.csv
-```
-### Important Directories
-- ```css``` contains the css code used to design the website,
-- ```cure_search``` contains the files used for the CURE Search website,
-- ```metadata``` contains the raw ```csv``` files for the datasets used in MICB_V 305,
-- ```Project_Database.csv``` contains the datasets used in MICB_V 305 in a human-readable file.
+Metadata files for each dataset should be uploaded to /docs/metadata/datasets. Two examples are provided for reference - see the /docs/metadata page for more details.
 
-## Dataset Requirements
-- The file can have any title, but it must match the filepath provided in the project database file.
-- The metadata should be a tidy table in csv or tsv format, where each sample is a row and each variable is a column.
-- The metadata table should not include any additional lines (ex. a line of text in a row above the table)
-- The metadata should match the version provided to students. This will help to ensure that students accurately report which variables they analyzed.
+The only file that requires continual updating is the Project_Database.csv file, located in the /docs/ folder. This file records:
+
+-    All of the available datasets for your class
+-    All of the projects completed by students each semester
+-    Basic information about each project (titles, key outcome variables, etc)
+
+This file is essential for the rest of the website to function. It is recommended to update the file before the start of each new semester by adding all projects from the previous semester. This information can be easily collected from students via a simple survey. The minimum required information for each row is:
+
+-    Data_Name (name of the dataset)
+-    Data_Metadata (file path to the metadata table within the repo)
+-    Paper_Metadata_Columns (the key outcome variables used per study - the number of times each variable is used is tracked, which helps students find novel projects)
+
+Other columns are technically optional, although the website’s search functions will not work as well without them.
+
+The project database can be downloaded, updated, and re-uploaded manually through github.com; however, it is easier in the long term to use a service such as GitHub Desktop to sync the repository to your personal computer. Any updates made on your own computer must be pushed to the online repository before they will be reflected in the repository website - please see GitHub Desktop documentation for more information.
+
+## Using the Website
+
+Once the website is live, the students and/or the teaching team can use it to rapidly explore available class datasets, including summaries of past projects as well as querying the sample sizes of each variable.
