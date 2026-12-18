@@ -31,9 +31,9 @@ The only file that requires continual updating is the ```Project_Database.csv```
 
 This file is essential for the rest of the website to function. It is recommended to update the file before the start of each new semester by adding all projects from the previous semester. This information can be easily collected from students via a simple survey. The minimum required information for each row is:
 
--    Data_Name (name of the dataset)
--    Data_Metadata (file path to the metadata table within the repo)
--    Paper_Metadata_Columns (the key outcome variables used per study - the number of times each variable is used is tracked, which helps students find novel projects)
+-    ```Data_Name``` (name of the dataset)
+-    ```Data_Metadata``` (file path to the metadata table within the repo)
+-    ```Paper_Metadata_Columns``` (the key outcome variables used per study - the number of times each variable is used is tracked, which helps students find novel projects)
 
 Other columns are technically optional, although the website’s search functions will not work as well without them.
 
