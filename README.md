@@ -5,7 +5,7 @@ This repository serves as a resource for instructors teaching **Course-based Und
 This template GitHub repository can be used to **create, manage, and examine** a compendium of past student projects, as well as **interactively view the metadata** associated with each class dataset. Existing projects can be searched using keywords, while each study’s metadata can be viewed and queried in the following ways: 
 
 -  The **number of times each variable has been used by previous projects** is colour-coded within the metadata table and summarized below the table. 
--  One or more variables can be selected to generate a contingency table, allowing users to quickly **assess if there are enough samples for a given analysis. **
+-  One or more variables can be selected to generate a contingency table, allowing users to quickly **assess if there are enough samples for a given analysis.**
 -  One numeric variable at a time can be selected to generate a histogram, allowing users to see the **spread of numeric values**.
 
 ## Set Up
