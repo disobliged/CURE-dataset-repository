@@ -12,17 +12,18 @@ This template GitHub repository can be used to **create, manage, and examine** a
 
 The repository produces an HTML website, meaning that users do not require coding experience. To create a class repository from the template, the instructor should: 
 
-1.  Click the green “Use this template” button at the top right of the webpage https://github.com/disobliged/CURE-dataset-repository and select “Create a new repository”. This creates a clean version of the repository on the instructor’s account that is no longer linked to the template. 2.  Give the repository a descriptive name and keep the default settings. 
-3.  To activate the website, go to Settings -> Pages. Under Branch, select “main”, set the folder to /docs, and click Save.  
-4.  A Deployments tab will appear on the main page of the repository beneath the About section (right side of page). After a few minutes, the website will have initialized and will be accessible at [your username].github.io/[your repository name]. 
+1.  Click the green “Use this template” button at the top right of the webpage https://github.com/disobliged/CURE-dataset-repository and select “Create a new repository.” This creates a clean version of the repository on the instructor’s account that is no longer linked to the template.
+2.  Give the repository a descriptive name and keep the default settings. 
+3.  To activate the website, go to Settings -> Pages. Under Branch, select “main”, set the folder to ```/docs```, and click Save.  
+4.  A Deployments tab will appear on the main page of the repository beneath the About section (right side of page). After a few minutes, the website will have initialized and will be accessible at ```[your username].github.io/[your repository name]```. 
 5.  All subsequent changes to the repo will trigger a new deployment, ensuring that the website automatically stays up to date. 
 6. Add and maintain your datasets as described below.
 
 ## Adding and Maintaining Datasets
 
-Metadata files for each dataset should be uploaded to /docs/metadata/datasets. Two examples are provided for reference - see the /docs/metadata page for more details.
+Metadata files for each dataset should be uploaded to ```/docs/metadata/datasets```. Two examples are provided for reference - see the ```/docs/metadata page``` for more details.
 
-The only file that requires continual updating is the Project_Database.csv file, located in the /docs/ folder. This file records:
+The only file that requires continual updating is the ```Project_Database.csv``` file, located in the ```/docs/``` folder. This file records:
 
 -    All of the available datasets for your class
 -    All of the projects completed by students each semester
